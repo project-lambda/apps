@@ -45,8 +45,8 @@ jobs:
       - run: npm ci
         working-directory: .fortress
       # The back office (/admin, server actions, proxy) and the form API cannot be statically exported;
-      # they live on Vercel. The public site only imports from src/lib and src/components.
-      - run: rm -rf src/app/admin src/app/api src/server src/proxy.ts && npm run build
+      # they live on Vercel. The public site only imports from src/lib and src/components outside admin/.
+      - run: rm -rf src/app/admin src/app/api src/server src/components/admin src/proxy.ts && npm run build
         working-directory: .fortress
         env:
           GH_PAGES: "1"
