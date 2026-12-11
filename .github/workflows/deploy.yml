@@ -44,8 +44,9 @@ jobs:
           path: .fortress
       - run: npm ci
         working-directory: .fortress
-      # Route handlers cannot be statically exported; the live form API stays on Vercel.
-      - run: rm -rf src/app/api && npm run build
+      # The back office (/admin, server actions, proxy) and the form API cannot be statically exported;
+      # they live on Vercel. The public site only imports from src/lib and src/components.
+      - run: rm -rf src/app/admin src/app/api src/server src/proxy.ts && npm run build
         working-directory: .fortress
         env:
           GH_PAGES: "1"
