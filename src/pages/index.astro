@@ -193,6 +193,32 @@ const values = [
     </div>
   </section>
 
+  <section class="wrap block" id="about">
+    <div class="section-head r"><h2>About me</h2></div>
+    <div class="card about r" style={`--accent:${site.accent}`}>
+      <div class="about-copy">
+        <h3>Hi, I'm {site.name}.</h3>
+        <p class="muted">
+          I'm a developer in {site.location}, and I make small apps for the Mac, iPhone and Android. Most of them
+          started as a job I wanted done myself: cleaning up a Mac, writing without sending my words to a server,
+          getting screenshots ready for the stores.
+        </p>
+        <p class="muted">
+          I keep them simple on purpose. Your data stays on your device, there's no account to make, and there are
+          no ads or tracking. If something breaks, or you have an idea for one of the apps, write to me. I'd like to
+          hear it.
+        </p>
+      </div>
+      <div class="about-contact">
+        <dl>
+          <div><dt>Email</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd></div>
+          <div><dt>Based in</dt><dd>{site.location}</dd></div>
+        </dl>
+        <a class="button magnetic" href={`mailto:${site.email}`} data-cursor>Email me <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
   {
     retired.length > 0 && (
       <section class="wrap block">
@@ -458,4 +484,18 @@ const values = [
   }
 
   .retired { padding-left: 1.2em; }
+
+  /* ── about ──────────────────────────────────────────────────── */
+  .about { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; padding: 36px; }
+  .about h3 { margin: 0 0 14px; font-size: 1.5rem; }
+  .about-copy p { margin: 0 0 12px; max-width: 60ch; }
+  .about-copy p:last-child { margin-bottom: 0; }
+  .about-contact { display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .about-contact dl { margin: 0; display: grid; gap: 16px; }
+  .about-contact dt { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .about-contact dd { margin: 4px 0 0; color: var(--ink); overflow-wrap: anywhere; }
+  .about-contact .button { align-self: start; }
+  @media (max-width: 760px) {
+    .about { grid-template-columns: 1fr; gap: 26px; padding: 24px; }
+  }
 </style>
