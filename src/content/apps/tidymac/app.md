@@ -10,8 +10,8 @@ order: 2
 # Direct download ahead of any store. Rebuild with scripts/release.sh in
 # the TidyMac repo (Developer ID signed and notarized) and replace the file.
 mac:
-  file: downloads/TidyMac-0.1.0-5.dmg
-  version: 0.1.0 (build 5)
+  file: downloads/TidyMac-0.1.0-6.dmg
+  version: 0.1.0 (build 6)
   minimumOS: '14'
 video:
   file: media/tidymac.mp4
