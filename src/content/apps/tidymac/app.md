@@ -10,8 +10,8 @@ order: 2
 # Direct download ahead of any store. Rebuild with scripts/release.sh in
 # the TidyMac repo (Developer ID signed and notarized) and replace the file.
 mac:
-  file: downloads/TidyMac-0.2.0-7.dmg
-  version: 0.2.0 (build 7)
+  file: downloads/TidyMac-0.2.0-8.dmg
+  version: 0.2.0 (build 8)
   # Sends people to the build published at https://tidymac-admin.vercel.app/admin#updates,
   # so publish a new build there too.
   countedUrl: https://tidymac-admin.vercel.app/api/download?source=website
