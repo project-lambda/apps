@@ -26,6 +26,7 @@ const downloads =
         mac && {
           label: 'Download for Mac',
           file: mac.file,
+          url: mac.countedUrl,
           meta: `Mac · version ${mac.version} · ${size(mac.file)} · macOS ${mac.minimumOS} or later, Apple Silicon and Intel`,
         },
         android && {
@@ -33,11 +34,11 @@ const downloads =
           file: android.file,
           meta: `Android · version ${android.version} · ${size(android.file)} · Android ${android.minimumOS} or later`,
         },
-      ].filter(Boolean) as { label: string; file: string; meta: string }[]);
+      ].filter(Boolean) as { label: string; file: string; url?: string; meta: string }[]);
 // Store listings come first once the app is live; direct downloads follow.
 const buttons = [
   ...(status === 'live' ? links.map((l) => ({ ...l, download: false })) : []),
-  ...downloads.map((d) => ({ label: d.label, url: href(d.file), download: true })),
+  ...downloads.map((d) => ({ label: d.label, url: d.url ?? href(d.file), download: true })),
 ];
 const upcoming = [stores.googlePlay && 'Google Play', stores.appStore && 'the App Store'].filter(Boolean);
 ---

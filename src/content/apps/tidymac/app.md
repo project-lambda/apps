@@ -12,6 +12,9 @@ order: 2
 mac:
   file: downloads/TidyMac-0.1.0-6.dmg
   version: 0.1.0 (build 6)
+  # Sends people to the build published at https://tidymac-admin.vercel.app/admin#updates,
+  # so publish a new build there too.
+  countedUrl: https://tidymac-admin.vercel.app/api/download?source=website
   minimumOS: '14'
 video:
   file: media/tidymac.mp4

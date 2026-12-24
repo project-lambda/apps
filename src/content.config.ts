@@ -65,6 +65,8 @@ const apps = defineCollection({
         .object({
           file: z.string(),
           version: z.string(),
+          /** Counts the download, then redirects to the file. `file` still gives the size. */
+          countedUrl: z.string().url().optional(),
           /** Oldest supported macOS, for example `11`. */
           minimumOS: z.string(),
         })
