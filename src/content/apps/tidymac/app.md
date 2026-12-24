@@ -10,8 +10,8 @@ order: 2
 # Direct download ahead of any store. Rebuild with scripts/release.sh in
 # the TidyMac repo (Developer ID signed and notarized) and replace the file.
 mac:
-  file: downloads/TidyMac-0.1.0-6.dmg
-  version: 0.1.0 (build 6)
+  file: downloads/TidyMac-0.2.0-7.dmg
+  version: 0.2.0 (build 7)
   # Sends people to the build published at https://tidymac-admin.vercel.app/admin#updates,
   # so publish a new build there too.
   countedUrl: https://tidymac-admin.vercel.app/api/download?source=website
@@ -38,7 +38,7 @@ features:
   - title: Status
     text: A live dashboard for CPU, memory, disk, network, battery and fans, with the processes behind them. The same numbers sit in the menu bar, which opens with your Mac.
   - title: Light, fast, no subscription
-    text: Five tabs in one native window, built for Apple Silicon and Intel. Under 5 MB to download and under 9 MB installed, and a full scan of a well-used Mac takes about half a minute.
+    text: Five tabs in one native window, built for Apple Silicon and Intel. Under 7 MB to download and about 14 MB installed, and a full scan of a well-used Mac takes about half a minute.
 faq:
   - q: Does TidyMac delete anything without asking?
     a: No. Every clean shows the full list first, and cleaned files go to the Trash so you can put them back. Uninstalling an app and emptying the Trash delete permanently, and TidyMac says so before you confirm.
