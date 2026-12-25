@@ -2,7 +2,8 @@
 name: DocScanner
 tagline: Scan to PDF, entirely offline
 summary: A document scanner for phone and tablet that saves straight to PDF, keeps every scan on your device, and has no account, cloud or ads.
-accent: '#6366F1'
+icon: ./icon.png
+accent: '#0A7F72'
 category: Productivity
 status: coming-soon
 order: 4

@@ -14,6 +14,7 @@ const links = [
   stores.googlePlay && { label: 'Get it on Google Play', url: stores.googlePlay },
   stores.appStore && { label: 'Download on the App Store', url: stores.appStore },
   stores.web && { label: 'Open on the web', url: stores.web },
+  stores.website && { label: `Get it at ${new URL(stores.website).hostname}`, url: stores.website },
 ].filter(Boolean) as { label: string; url: string }[];
 
 // Statting the file also fails the build when app.md points at a download

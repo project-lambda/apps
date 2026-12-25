@@ -17,25 +17,25 @@ const shots = apps.flatMap((a) => a.data.screenshots.slice(0, 2).map((src) => ({
 
 // Words starting with * are lit in the accent gradient.
 const statement =
-  'Every app here does *one *job. It works *on *your *device, never asks you to sign up, never shows you an ad, and keeps working long after launch.';
+  'Every app here does *one *job. It works *on *your *device, never shows you an ad, and keeps working long after launch.';
 const words = statement.split(' ').map((w) => ({ text: w.replace(/^\*/, ''), lit: w.startsWith('*') }));
 
 // Glyphs are 24px line icons, drawn to sit with the Inter text.
 const values = [
   {
     num: '01', title: 'On your device', tint: '#34D399',
-    text: 'Your files stay where they are. No uploads, no servers holding your data.',
+    text: 'Your files stay where they are. The work happens on your device, not on a server.',
     glyph: '<rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/>',
   },
   {
-    num: '02', title: 'No account', tint: '#38BDF8',
-    text: 'Open the app and use it. Nothing to sign up for, nothing to remember.',
-    glyph: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/><path d="M3 3l18 18"/>',
+    num: '02', title: 'Rarely an account', tint: '#38BDF8',
+    text: 'Most apps just open and work. SkribeFlow asks for a free account before you download it.',
+    glyph: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>',
   },
   {
-    num: '03', title: 'No ads, no tracking', tint: '#818CF8',
-    text: 'No advertising libraries and no analytics watching what you do.',
-    glyph: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/>',
+    num: '03', title: 'No ads, clear privacy', tint: '#818CF8',
+    text: 'No advertising in any app. If one counts usage or reports crashes, its privacy policy says what it sends.',
+    glyph: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   },
   {
     num: '04', title: 'Built to last', tint: '#C084FC',
@@ -51,7 +51,7 @@ const values = [
 
     <div class="wrap">
       <span class="eyebrow glass r"><b>{apps.length} apps</b> in the workshop <i class="ping"></i></span>
-      <h1 class="display r">Small tools, built with <span class="serif">care</span> and no tracking.</h1>
+      <h1 class="display r">Small tools, built with <span class="serif">care</span> and no ads.</h1>
       <p class="lede r">{site.tagline} Made in {site.location}, shipped worldwide.</p>
       <div class="cta-row r">
         <a class="button magnetic" href="#apps" data-cursor>Browse the apps <span class="arrow">→</span></a>
@@ -213,8 +213,8 @@ const values = [
           getting screenshots ready for the stores.
         </p>
         <p class="muted">
-          I keep them simple on purpose. Your data stays on your device, there's no account to make, and there are
-          no ads or tracking. If something breaks, or you have an idea for one of the apps, write to me. I'd like to
+          I keep them simple on purpose. They do their work on your device, most need no account, and none of them
+          show ads. If something breaks, or you have an idea for one of the apps, write to me. I'd like to
           hear it.
         </p>
       </div>

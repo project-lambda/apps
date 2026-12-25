@@ -55,6 +55,8 @@ const apps = defineCollection({
           googlePlay: z.url().optional(),
           appStore: z.url().optional(),
           web: z.url().optional(),
+          /** The app's own website, for apps sold or downloaded there. */
+          website: z.url().optional(),
         })
         .default({}),
       /**
